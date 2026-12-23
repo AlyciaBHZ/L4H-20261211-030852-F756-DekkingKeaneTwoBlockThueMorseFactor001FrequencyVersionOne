@@ -17,7 +17,7 @@ theorem AP.translate (h : AP f l d) (s : ℕ) : AP (fun i => f (i+s)) l d := by
   intro p hp hc r
   simpa only [Nat.add_assoc] using h p hp hc (r+s)
 
-theorem constant (l : ℝ) : AP (fun _ => l) l 0 :=
+theorem constantMean (l : ℝ) : AP (fun _ => l) l 0 :=
   fun _ _ _ _ => simple fun _ => by simp
 
 theorem assemble {a b c u v w : ℝ}

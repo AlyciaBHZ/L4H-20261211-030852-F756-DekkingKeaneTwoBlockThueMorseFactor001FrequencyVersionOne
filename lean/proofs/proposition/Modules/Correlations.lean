@@ -51,7 +51,7 @@ theorem adj (h : Model s) : Exact (Q s) (-1/3) := by
       unfold Q
       rw [h.second,h.third,mul_neg,← sq,h.sqr]
     simp only [e]
-    exact constant _
+    exact constantMean _
   · have e (i : ℕ) : Q s (3*i+2) = -Q s (2*i+1) := by
       unfold Q
       rw [h.third,show 3*i+2+1=3*(i+1) by omega,h.first,
